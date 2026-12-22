@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Food Menu Browser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍽️ Food Menu Browser</h1>
+  </header>
+
+  <section class="filters">
+    <input id="search" type="search" placeholder="Search dish name…">
+
+    <select id="veg">
+      <option value="any">Any type</option>
+      <option value="veg">Veg</option>
+      <option value="nonveg">Non-veg</option>
+      <option value="egg">Egg</option>
+    </select>
+
+    <label><input type="checkbox" id="jain"> Jain-friendly</label>
+
+    <label>Max spice
+      <input type="range" id="maxSpice" min="0" max="5" value="5">
+      <span id="spiceVal">5</span>
+    </label>
+
+    <select id="restaurant">
+      <option value="">All restaurants</option>
+    </select>
+
+    <fieldset class="allergens">
+      <legend>Exclude allergens</legend>
+      <label><input type="checkbox" value="gluten"> gluten</label>
+      <label><input type="checkbox" value="dairy"> dairy</label>
+      <label><input type="checkbox" value="soy"> soy</label>
+      <label><input type="checkbox" value="peanut"> peanut</label>
+      <label><input type="checkbox" value="tree_nut"> tree_nut</label>
+      <label><input type="checkbox" value="egg"> egg</label>
+      <label><input type="checkbox" value="shellfish"> shellfish</label>
+    </fieldset>
+
+    <button id="reset">Reset</button>
+  </section>
+
+  <p id="summary"></p>
+  <main id="grid" class="grid"></main>
+
+  <script src="app.js"></script>
+</body>
+</html>
